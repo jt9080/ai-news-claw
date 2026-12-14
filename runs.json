@@ -4023,5 +4023,30 @@
       "published": 8
     },
     "state": "ok"
+  },
+  {
+    "run_at": "2026-12-14T13:48:56.293744+00:00",
+    "window": {
+      "start": "2026-12-13T00:00:00+00:00",
+      "end": "2026-12-14T00:00:00+00:00"
+    },
+    "feeds": {
+      "hackernews": "ok",
+      "github": "ok",
+      "huggingface": "ok",
+      "arxiv": "ok",
+      "reddit": "failed",
+      "blogs": "ok",
+      "judge": "failed"
+    },
+    "counts": {
+      "candidates": 110,
+      "kept": 68,
+      "new": 25,
+      "resurfaced": 0,
+      "suppressed": 60,
+      "published": 8
+    },
+    "state": "ok"
   }
 ]
