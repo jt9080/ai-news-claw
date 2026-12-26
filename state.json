@@ -29456,6 +29456,34 @@
       "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
       "velocity": 0.0
     },
+    "blogs:https://simonwillison.net/2026/Dec/25/building-datasette-plugins/": {
+      "first_seen": "2026-12-26T05:37:23.142921+00:00",
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 0,
+      "prior_value": 0,
+      "reported_at": "2026-12-26T05:37:23.142921+00:00",
+      "signal_name": "editorial",
+      "signal_value": 0,
+      "source": "blogs",
+      "source_id": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "velocity": 0.0
+    },
+    "blogs:https://simonwillison.net/2026/Dec/25/pelican-brass-band/": {
+      "first_seen": "2026-12-26T05:37:23.142921+00:00",
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 0,
+      "prior_value": 0,
+      "reported_at": "2026-12-26T05:37:23.142921+00:00",
+      "signal_name": "editorial",
+      "signal_value": 0,
+      "source": "blogs",
+      "source_id": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "title": "Pelican brass band Christmas carols",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "velocity": 0.0
+    },
     "blogs:https://simonwillison.net/2026/Dec/3/matthew-prince/": {
       "first_seen": "2026-12-04T00:53:34.485708+00:00",
       "last_seen": "2026-12-04T00:53:34.485708+00:00",
@@ -36416,17 +36444,17 @@
     },
     "github:Bndrwe/bob": {
       "first_seen": "2026-12-21T05:14:18.551434+00:00",
-      "last_seen": "2026-12-25T05:41:48.721298+00:00",
-      "peak_signal": 3898,
-      "prior_value": 3571,
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 4139,
+      "prior_value": 3898,
       "reported_at": "2026-12-21T05:14:18.551434+00:00",
       "signal_name": "stars",
-      "signal_value": 3898,
+      "signal_value": 4139,
       "source": "github",
       "source_id": "Bndrwe/bob",
       "title": "Bndrwe/bob",
       "url": "https://github.com/Bndrwe/bob",
-      "velocity": 327.0
+      "velocity": 241.0
     },
     "github:BuilderIO/skills": {
       "first_seen": "2026-07-08T08:29:23.923902+00:00",
@@ -36500,17 +36528,17 @@
     },
     "github:Covex-Code/covex-neuron": {
       "first_seen": "2026-12-11T14:50:38.905967+00:00",
-      "last_seen": "2026-12-25T05:41:48.721298+00:00",
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
       "peak_signal": 3475,
-      "prior_value": 3444,
+      "prior_value": 3442,
       "reported_at": "2026-12-11T14:50:38.905967+00:00",
       "signal_name": "stars",
-      "signal_value": 3442,
+      "signal_value": 3439,
       "source": "github",
       "source_id": "Covex-Code/covex-neuron",
       "title": "Covex-Code/covex-neuron",
       "url": "https://github.com/Covex-Code/covex-neuron",
-      "velocity": -2.0
+      "velocity": -3.0
     },
     "github:DIYgod/pinky": {
       "first_seen": "2026-11-12T06:58:19.999749+00:00",
@@ -36976,17 +37004,17 @@
     },
     "github:Minglink/Antigravity-jailbreak": {
       "first_seen": "2026-12-25T05:41:48.721298+00:00",
-      "last_seen": "2026-12-25T05:41:48.721298+00:00",
-      "peak_signal": 1927,
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 2027,
       "prior_value": 1927,
       "reported_at": "2026-12-25T05:41:48.721298+00:00",
       "signal_name": "stars",
-      "signal_value": 1927,
+      "signal_value": 2027,
       "source": "github",
       "source_id": "Minglink/Antigravity-jailbreak",
       "title": "Minglink/Antigravity-jailbreak",
       "url": "https://github.com/Minglink/Antigravity-jailbreak",
-      "velocity": 81.46
+      "velocity": 100.0
     },
     "github:Minglink/dsh-jailbreak-workflow": {
       "first_seen": "2026-11-26T07:59:54.815913+00:00",
@@ -37214,17 +37242,17 @@
     },
     "github:PycKamil/skyfall": {
       "first_seen": "2026-12-24T05:50:52.593030+00:00",
-      "last_seen": "2026-12-25T05:41:48.721298+00:00",
-      "peak_signal": 2728,
-      "prior_value": 2147,
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 2957,
+      "prior_value": 2728,
       "reported_at": "2026-12-24T05:50:52.593030+00:00",
       "signal_name": "stars",
-      "signal_value": 2728,
+      "signal_value": 2957,
       "source": "github",
       "source_id": "PycKamil/skyfall",
       "title": "PycKamil/skyfall",
       "url": "https://github.com/PycKamil/skyfall",
-      "velocity": 581.0
+      "velocity": 229.0
     },
     "github:QingYunA/answer-me-with-html": {
       "first_seen": "2026-10-05T05:23:41.647811+00:00",
@@ -37298,17 +37326,17 @@
     },
     "github:QwinkleTee/fastsh": {
       "first_seen": "2026-12-10T14:14:29.145221+00:00",
-      "last_seen": "2026-12-25T05:41:48.721298+00:00",
-      "peak_signal": 2834,
-      "prior_value": 2812,
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 2886,
+      "prior_value": 2834,
       "reported_at": "2026-12-12T14:38:02.846399+00:00",
       "signal_name": "stars",
-      "signal_value": 2834,
+      "signal_value": 2886,
       "source": "github",
       "source_id": "QwinkleTee/fastsh",
       "title": "QwinkleTee/fastsh",
       "url": "https://github.com/QwinkleTee/fastsh",
-      "velocity": 22.0
+      "velocity": 52.0
     },
     "github:RainBowLuoCS/Gamer": {
       "first_seen": "2026-11-25T08:12:56.289236+00:00",
@@ -37480,17 +37508,17 @@
     },
     "github:SirilLM/siri-llm": {
       "first_seen": "2026-12-18T05:00:19.930684+00:00",
-      "last_seen": "2026-12-25T05:41:48.721298+00:00",
-      "peak_signal": 2770,
-      "prior_value": 2716,
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 2807,
+      "prior_value": 2770,
       "reported_at": "2026-12-19T04:54:24.003271+00:00",
       "signal_name": "stars",
-      "signal_value": 2770,
+      "signal_value": 2807,
       "source": "github",
       "source_id": "SirilLM/siri-llm",
       "title": "SirilLM/siri-llm",
       "url": "https://github.com/SirilLM/siri-llm",
-      "velocity": 54.0
+      "velocity": 37.0
     },
     "github:SmileLikeYe/agent-chief": {
       "first_seen": "2026-07-19T03:40:02.641715+00:00",
@@ -37536,17 +37564,17 @@
     },
     "github:Sudhendra/pretrain-index": {
       "first_seen": "2026-12-22T06:30:42.816897+00:00",
-      "last_seen": "2026-12-24T05:50:52.593030+00:00",
-      "peak_signal": 1777,
-      "prior_value": 1740,
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 1809,
+      "prior_value": 1777,
       "reported_at": "2026-12-22T06:30:42.816897+00:00",
       "signal_name": "stars",
-      "signal_value": 1777,
+      "signal_value": 1809,
       "source": "github",
       "source_id": "Sudhendra/pretrain-index",
       "title": "Sudhendra/pretrain-index",
       "url": "https://github.com/Sudhendra/pretrain-index",
-      "velocity": 37.0
+      "velocity": 32.0
     },
     "github:Tencent-Hunyuan/Hunyuan3D-WorldClaw": {
       "first_seen": "2026-08-23T01:52:59.308960+00:00",
@@ -37578,17 +37606,17 @@
     },
     "github:TiElixir/blender-anything": {
       "first_seen": "2026-12-21T05:14:18.551434+00:00",
-      "last_seen": "2026-12-25T05:41:48.721298+00:00",
-      "peak_signal": 2225,
-      "prior_value": 2104,
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 2380,
+      "prior_value": 2225,
       "reported_at": "2026-12-21T05:14:18.551434+00:00",
       "signal_name": "stars",
-      "signal_value": 2225,
+      "signal_value": 2380,
       "source": "github",
       "source_id": "TiElixir/blender-anything",
       "title": "TiElixir/blender-anything",
       "url": "https://github.com/TiElixir/blender-anything",
-      "velocity": 121.0
+      "velocity": 155.0
     },
     "github:To3akaRin/mac-computer-use": {
       "first_seen": "2026-09-24T04:32:21.357148+00:00",
@@ -38278,17 +38306,17 @@
     },
     "github:cloudspannerecosystem/spannercg": {
       "first_seen": "2026-12-23T05:47:41.675462+00:00",
-      "last_seen": "2026-12-25T05:41:48.721298+00:00",
-      "peak_signal": 3557,
-      "prior_value": 3282,
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 3748,
+      "prior_value": 3557,
       "reported_at": "2026-12-23T05:47:41.675462+00:00",
       "signal_name": "stars",
-      "signal_value": 3557,
+      "signal_value": 3748,
       "source": "github",
       "source_id": "cloudspannerecosystem/spannercg",
       "title": "cloudspannerecosystem/spannercg",
       "url": "https://github.com/cloudspannerecosystem/spannercg",
-      "velocity": 275.0
+      "velocity": 191.0
     },
     "github:cobusgreyling/loop-engineering": {
       "first_seen": "2026-07-08T08:29:23.923902+00:00",
@@ -38418,17 +38446,17 @@
     },
     "github:datawhalechina/how-agentic": {
       "first_seen": "2026-12-10T14:14:29.145221+00:00",
-      "last_seen": "2026-12-25T05:41:48.721298+00:00",
-      "peak_signal": 2420,
-      "prior_value": 2358,
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 2456,
+      "prior_value": 2420,
       "reported_at": "2026-12-12T14:38:02.846399+00:00",
       "signal_name": "stars",
-      "signal_value": 2420,
+      "signal_value": 2456,
       "source": "github",
       "source_id": "datawhalechina/how-agentic",
       "title": "datawhalechina/how-agentic",
       "url": "https://github.com/datawhalechina/how-agentic",
-      "velocity": 62.0
+      "velocity": 36.0
     },
     "github:datawhalechina/zero-to-sglang": {
       "first_seen": "2026-09-17T04:42:27.043340+00:00",
@@ -38712,17 +38740,17 @@
     },
     "github:future-agi/omega": {
       "first_seen": "2026-12-18T05:00:19.930684+00:00",
-      "last_seen": "2026-12-25T05:41:48.721298+00:00",
-      "peak_signal": 4814,
-      "prior_value": 3014,
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 5875,
+      "prior_value": 4814,
       "reported_at": "2026-12-19T04:54:24.003271+00:00",
       "signal_name": "stars",
-      "signal_value": 4814,
+      "signal_value": 5875,
       "source": "github",
       "source_id": "future-agi/omega",
       "title": "future-agi/omega",
       "url": "https://github.com/future-agi/omega",
-      "velocity": 1800.0
+      "velocity": 1061.0
     },
     "github:fuxicodex/Fuxi": {
       "first_seen": "2026-08-20T01:44:37.526993+00:00",
@@ -38908,12 +38936,12 @@
     },
     "github:ibelick/skills": {
       "first_seen": "2026-12-07T07:47:31.861196+00:00",
-      "last_seen": "2026-12-25T05:41:48.721298+00:00",
-      "peak_signal": 3805,
-      "prior_value": 3790,
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 3820,
+      "prior_value": 3805,
       "reported_at": "2026-12-07T07:47:31.861196+00:00",
       "signal_name": "stars",
-      "signal_value": 3805,
+      "signal_value": 3820,
       "source": "github",
       "source_id": "ibelick/skills",
       "title": "ibelick/skills",
@@ -39286,17 +39314,17 @@
     },
     "github:lymvista/DeskDive": {
       "first_seen": "2026-12-18T05:00:19.930684+00:00",
-      "last_seen": "2026-12-25T05:41:48.721298+00:00",
-      "peak_signal": 6176,
-      "prior_value": 5936,
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 6388,
+      "prior_value": 6176,
       "reported_at": "2026-12-18T05:00:19.930684+00:00",
       "signal_name": "stars",
-      "signal_value": 6176,
+      "signal_value": 6388,
       "source": "github",
       "source_id": "lymvista/DeskDive",
       "title": "lymvista/DeskDive",
       "url": "https://github.com/lymvista/DeskDive",
-      "velocity": 240.0
+      "velocity": 212.0
     },
     "github:lyra81604/zhengxi-views": {
       "first_seen": "2026-07-08T08:29:23.923902+00:00",
@@ -39622,17 +39650,17 @@
     },
     "github:nexu-io/opentv": {
       "first_seen": "2026-12-20T04:43:22.060640+00:00",
-      "last_seen": "2026-12-25T05:41:48.721298+00:00",
-      "peak_signal": 2483,
-      "prior_value": 2380,
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 2572,
+      "prior_value": 2483,
       "reported_at": "2026-12-20T04:43:22.060640+00:00",
       "signal_name": "stars",
-      "signal_value": 2483,
+      "signal_value": 2572,
       "source": "github",
       "source_id": "nexu-io/opentv",
       "title": "nexu-io/opentv",
       "url": "https://github.com/nexu-io/opentv",
-      "velocity": 103.0
+      "velocity": 89.0
     },
     "github:nokia-applied-research/AnyJev": {
       "first_seen": "2026-09-28T05:10:46.253016+00:00",
@@ -39748,17 +39776,17 @@
     },
     "github:openai/mcpfs": {
       "first_seen": "2026-12-06T07:12:03.679387+00:00",
-      "last_seen": "2026-12-25T05:41:48.721298+00:00",
-      "peak_signal": 4235,
-      "prior_value": 4220,
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 4253,
+      "prior_value": 4235,
       "reported_at": "2026-12-06T07:12:03.679387+00:00",
       "signal_name": "stars",
-      "signal_value": 4235,
+      "signal_value": 4253,
       "source": "github",
       "source_id": "openai/mcpfs",
       "title": "openai/mcpfs",
       "url": "https://github.com/openai/mcpfs",
-      "velocity": 15.0
+      "velocity": 18.0
     },
     "github:openartifactsai/open-artifacts": {
       "first_seen": "2026-12-12T14:38:02.846399+00:00",
@@ -40028,17 +40056,17 @@
     },
     "github:sai2fast/zword": {
       "first_seen": "2026-12-10T14:14:29.145221+00:00",
-      "last_seen": "2026-12-25T05:41:48.721298+00:00",
-      "peak_signal": 6434,
-      "prior_value": 6184,
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 6595,
+      "prior_value": 6434,
       "reported_at": "2026-12-10T14:14:29.145221+00:00",
       "signal_name": "stars",
-      "signal_value": 6434,
+      "signal_value": 6595,
       "source": "github",
       "source_id": "sai2fast/zword",
       "title": "sai2fast/zword",
       "url": "https://github.com/sai2fast/zword",
-      "velocity": 250.0
+      "velocity": 161.0
     },
     "github:sarpstar/cinecode": {
       "first_seen": "2026-11-10T07:01:50.008698+00:00",
@@ -40140,17 +40168,17 @@
     },
     "github:sol1560/Captae": {
       "first_seen": "2026-11-30T07:53:33.208963+00:00",
-      "last_seen": "2026-12-25T05:41:48.721298+00:00",
-      "peak_signal": 2631,
-      "prior_value": 2619,
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 2647,
+      "prior_value": 2631,
       "reported_at": "2026-12-01T15:49:19.099690+00:00",
       "signal_name": "stars",
-      "signal_value": 2631,
+      "signal_value": 2647,
       "source": "github",
       "source_id": "sol1560/Captae",
       "title": "sol1560/Captae",
       "url": "https://github.com/sol1560/Captae",
-      "velocity": 12.0
+      "velocity": 16.0
     },
     "github:sums001/Windows-Copilot-API": {
       "first_seen": "2026-07-08T08:29:23.923902+00:00",
@@ -40448,17 +40476,17 @@
     },
     "github:walidboulanouar/freefall": {
       "first_seen": "2026-12-15T19:23:07.347061+00:00",
-      "last_seen": "2026-12-25T05:41:48.721298+00:00",
-      "peak_signal": 42932,
-      "prior_value": 41894,
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 43809,
+      "prior_value": 42932,
       "reported_at": "2026-12-16T11:39:25.704143+00:00",
       "signal_name": "stars",
-      "signal_value": 42932,
+      "signal_value": 43809,
       "source": "github",
       "source_id": "walidboulanouar/freefall",
       "title": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
-      "velocity": 1038.0
+      "velocity": 877.0
     },
     "github:wang2122/sprix-sage-router": {
       "first_seen": "2026-08-23T01:52:59.308960+00:00",
@@ -40518,17 +40546,17 @@
     },
     "github:wrong-nebula/sculta": {
       "first_seen": "2026-12-08T10:45:50.233529+00:00",
-      "last_seen": "2026-12-25T05:41:48.721298+00:00",
-      "peak_signal": 37720,
-      "prior_value": 37013,
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 38684,
+      "prior_value": 37720,
       "reported_at": "2026-12-08T10:45:50.233529+00:00",
       "signal_name": "stars",
-      "signal_value": 37720,
+      "signal_value": 38684,
       "source": "github",
       "source_id": "wrong-nebula/sculta",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "velocity": 707.0
+      "velocity": 964.0
     },
     "github:xai-org/grok-build": {
       "first_seen": "2026-07-16T03:27:47.718940+00:00",
@@ -40560,17 +40588,17 @@
     },
     "github:xikhar/pixelcore": {
       "first_seen": "2026-12-08T10:45:50.233529+00:00",
-      "last_seen": "2026-12-25T05:41:48.721298+00:00",
-      "peak_signal": 3591,
-      "prior_value": 3537,
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 3637,
+      "prior_value": 3591,
       "reported_at": "2026-12-08T10:45:50.233529+00:00",
       "signal_name": "stars",
-      "signal_value": 3591,
+      "signal_value": 3637,
       "source": "github",
       "source_id": "xikhar/pixelcore",
       "title": "xikhar/pixelcore",
       "url": "https://github.com/xikhar/pixelcore",
-      "velocity": 54.0
+      "velocity": 46.0
     },
     "github:xzf-thu/VoiceMem": {
       "first_seen": "2026-09-09T04:26:55.729620+00:00",
@@ -40644,17 +40672,17 @@
     },
     "github:yetone/alma": {
       "first_seen": "2026-12-25T05:41:48.721298+00:00",
-      "last_seen": "2026-12-25T05:41:48.721298+00:00",
-      "peak_signal": 2358,
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 5295,
       "prior_value": 2358,
-      "reported_at": "2026-12-25T05:41:48.721298+00:00",
+      "reported_at": "2026-12-26T05:37:23.142921+00:00",
       "signal_name": "stars",
-      "signal_value": 2358,
+      "signal_value": 5295,
       "source": "github",
       "source_id": "yetone/alma",
       "title": "yetone/alma",
       "url": "https://github.com/yetone/alma",
-      "velocity": 2358.0
+      "velocity": 2937.0
     },
     "github:yetone/cumora": {
       "first_seen": "2026-08-18T01:43:24.515086+00:00",
@@ -40725,6 +40753,20 @@
       "title": "ysr666/dsh-vision-router",
       "url": "https://github.com/ysr666/dsh-vision-router",
       "velocity": 0.0
+    },
+    "github:yushu-ing/MacOverseas": {
+      "first_seen": "2026-12-26T05:37:23.142921+00:00",
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 1890,
+      "prior_value": 1890,
+      "reported_at": "2026-12-26T05:37:23.142921+00:00",
+      "signal_name": "stars",
+      "signal_value": 1890,
+      "source": "github",
+      "source_id": "yushu-ing/MacOverseas",
+      "title": "yushu-ing/MacOverseas",
+      "url": "https://github.com/yushu-ing/MacOverseas",
+      "velocity": 190.62
     },
     "github:yynxxxxx/Codex-X": {
       "first_seen": "2026-08-03T03:44:42.176087+00:00",
@@ -52934,6 +52976,62 @@
       "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
       "velocity": 102.0
     },
+    "hackernews:51050528": {
+      "first_seen": "2026-12-26T05:37:23.142921+00:00",
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 280,
+      "prior_value": 280,
+      "reported_at": null,
+      "signal_name": "points",
+      "signal_value": 280,
+      "source": "hackernews",
+      "source_id": "51050528",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "velocity": 280.0
+    },
+    "hackernews:51050669": {
+      "first_seen": "2026-12-26T05:37:23.142921+00:00",
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 330,
+      "prior_value": 330,
+      "reported_at": "2026-12-26T05:37:23.142921+00:00",
+      "signal_name": "points",
+      "signal_value": 330,
+      "source": "hackernews",
+      "source_id": "51050669",
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "velocity": 330.0
+    },
+    "hackernews:51053188": {
+      "first_seen": "2026-12-26T05:37:23.142921+00:00",
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 289,
+      "prior_value": 289,
+      "reported_at": "2026-12-26T05:37:23.142921+00:00",
+      "signal_name": "points",
+      "signal_value": 289,
+      "source": "hackernews",
+      "source_id": "51053188",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "velocity": 289.0
+    },
+    "hackernews:51054983": {
+      "first_seen": "2026-12-26T05:37:23.142921+00:00",
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 152,
+      "prior_value": 152,
+      "reported_at": null,
+      "signal_name": "points",
+      "signal_value": 152,
+      "source": "hackernews",
+      "source_id": "51054983",
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "velocity": 152.0
+    },
     "huggingface:model:0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF": {
       "first_seen": "2026-08-22T01:42:53.307534+00:00",
       "last_seen": "2026-08-22T01:42:53.307534+00:00",
@@ -53174,17 +53272,17 @@
     },
     "huggingface:model:AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF": {
       "first_seen": "2026-12-21T05:14:18.551434+00:00",
-      "last_seen": "2026-12-25T05:41:48.721298+00:00",
-      "peak_signal": 1049,
-      "prior_value": 960,
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 1113,
+      "prior_value": 1049,
       "reported_at": "2026-12-22T06:30:42.816897+00:00",
       "signal_name": "likes",
-      "signal_value": 1049,
+      "signal_value": 1113,
       "source": "huggingface",
       "source_id": "model:AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
       "title": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
       "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-      "velocity": 89.0
+      "velocity": 64.0
     },
     "huggingface:model:AtomicChat/Qwen-Image-2.1-Turbo-Uncensored-GGUF": {
       "first_seen": "2026-10-11T05:33:28.552327+00:00",
@@ -53202,17 +53300,17 @@
     },
     "huggingface:model:AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": {
       "first_seen": "2026-12-05T07:25:28.265693+00:00",
-      "last_seen": "2026-12-25T05:41:48.721298+00:00",
-      "peak_signal": 4943,
-      "prior_value": 4876,
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 4999,
+      "prior_value": 4943,
       "reported_at": "2026-12-06T07:12:03.679387+00:00",
       "signal_name": "likes",
-      "signal_value": 4943,
+      "signal_value": 4999,
       "source": "huggingface",
       "source_id": "model:AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "velocity": 67.0
+      "velocity": 56.0
     },
     "huggingface:model:Audio8/Audio8-TTS-Preview-0.6b": {
       "first_seen": "2026-07-31T03:41:47.673493+00:00",
@@ -53480,6 +53578,20 @@
       "url": "https://huggingface.co/ConwayResearch/Underdog-Saluki-27B-1.0",
       "velocity": 15.0
     },
+    "huggingface:model:DataifyResearch/Minimax-h3_Singularity_V3": {
+      "first_seen": "2026-12-26T05:37:23.142921+00:00",
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 421,
+      "prior_value": 421,
+      "reported_at": "2026-12-26T05:37:23.142921+00:00",
+      "signal_name": "likes",
+      "signal_value": 421,
+      "source": "huggingface",
+      "source_id": "model:DataifyResearch/Minimax-h3_Singularity_V3",
+      "title": "DataifyResearch/Minimax-h3_Singularity_V3",
+      "url": "https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3",
+      "velocity": 421.0
+    },
     "huggingface:model:DavidAU/Qwen3.6-27B-Fable-Fusion-711-Uncensored-Heretic-NM-DAU-NEO-MAX-MTP-GGUF": {
       "first_seen": "2026-07-20T03:53:51.276862+00:00",
       "last_seen": "2026-08-18T01:43:24.515086+00:00",
@@ -53636,17 +53748,17 @@
     },
     "huggingface:model:FermionResearch/Neutrino-2": {
       "first_seen": "2026-12-25T05:41:48.721298+00:00",
-      "last_seen": "2026-12-25T05:41:48.721298+00:00",
-      "peak_signal": 322,
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 446,
       "prior_value": 322,
-      "reported_at": null,
+      "reported_at": "2026-12-26T05:37:23.142921+00:00",
       "signal_name": "likes",
-      "signal_value": 322,
+      "signal_value": 446,
       "source": "huggingface",
       "source_id": "model:FermionResearch/Neutrino-2",
       "title": "FermionResearch/Neutrino-2",
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
-      "velocity": 322.0
+      "velocity": 124.0
     },
     "huggingface:model:FermionResearch/Phonon-2": {
       "first_seen": "2026-10-05T05:23:41.647811+00:00",
@@ -53888,17 +54000,17 @@
     },
     "huggingface:model:ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF": {
       "first_seen": "2026-12-23T05:47:41.675462+00:00",
-      "last_seen": "2026-12-25T05:41:48.721298+00:00",
-      "peak_signal": 441,
-      "prior_value": 358,
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 478,
+      "prior_value": 441,
       "reported_at": "2026-12-25T05:41:48.721298+00:00",
       "signal_name": "likes",
-      "signal_value": 441,
+      "signal_value": 478,
       "source": "huggingface",
       "source_id": "model:ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
       "title": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
       "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
-      "velocity": 83.0
+      "velocity": 37.0
     },
     "huggingface:model:ISTA-DASLab/Qwen3.8-27B-GSQ-RCO-GGUF": {
       "first_seen": "2026-09-03T04:09:59.611367+00:00",
@@ -54098,17 +54210,17 @@
     },
     "huggingface:model:Lightricks/LTX-2.5": {
       "first_seen": "2026-08-12T02:34:31.296058+00:00",
-      "last_seen": "2026-12-25T05:41:48.721298+00:00",
-      "peak_signal": 17173,
-      "prior_value": 17020,
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 17300,
+      "prior_value": 17173,
       "reported_at": "2026-08-13T02:36:08.576826+00:00",
       "signal_name": "likes",
-      "signal_value": 17173,
+      "signal_value": 17300,
       "source": "huggingface",
       "source_id": "model:Lightricks/LTX-2.5",
       "title": "Lightricks/LTX-2.5",
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
-      "velocity": 153.0
+      "velocity": 127.0
     },
     "huggingface:model:LiquidAI/LFM2.5-2.6B": {
       "first_seen": "2026-08-05T03:23:40.890400+00:00",
@@ -54210,17 +54322,17 @@
     },
     "huggingface:model:LoyalAI/loyal-6gb": {
       "first_seen": "2026-12-17T05:37:24.872499+00:00",
-      "last_seen": "2026-12-25T05:41:48.721298+00:00",
-      "peak_signal": 982,
-      "prior_value": 902,
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 1028,
+      "prior_value": 982,
       "reported_at": "2026-12-21T05:14:18.551434+00:00",
       "signal_name": "likes",
-      "signal_value": 982,
+      "signal_value": 1028,
       "source": "huggingface",
       "source_id": "model:LoyalAI/loyal-6gb",
       "title": "LoyalAI/loyal-6gb",
       "url": "https://huggingface.co/LoyalAI/loyal-6gb",
-      "velocity": 80.0
+      "velocity": 46.0
     },
     "huggingface:model:LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-V6-GGUF": {
       "first_seen": "2026-07-30T03:15:38.096363+00:00",
@@ -54672,17 +54784,17 @@
     },
     "huggingface:model:Qwen/Qwen4-35B-A3B": {
       "first_seen": "2026-12-05T07:25:28.265693+00:00",
-      "last_seen": "2026-12-25T05:41:48.721298+00:00",
-      "peak_signal": 11636,
-      "prior_value": 11510,
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 11738,
+      "prior_value": 11636,
       "reported_at": "2026-12-05T07:25:28.265693+00:00",
       "signal_name": "likes",
-      "signal_value": 11636,
+      "signal_value": 11738,
       "source": "huggingface",
       "source_id": "model:Qwen/Qwen4-35B-A3B",
       "title": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "velocity": 126.0
+      "velocity": 102.0
     },
     "huggingface:model:Qwen/Qwen4-35B-A3B-FP8": {
       "first_seen": "2026-12-05T07:25:28.265693+00:00",
@@ -55288,17 +55400,17 @@
     },
     "huggingface:model:apple/FLiTo": {
       "first_seen": "2026-12-19T04:54:24.003271+00:00",
-      "last_seen": "2026-12-25T05:41:48.721298+00:00",
-      "peak_signal": 1004,
-      "prior_value": 966,
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 1031,
+      "prior_value": 1004,
       "reported_at": "2026-12-21T05:14:18.551434+00:00",
       "signal_name": "likes",
-      "signal_value": 1004,
+      "signal_value": 1031,
       "source": "huggingface",
       "source_id": "model:apple/FLiTo",
       "title": "apple/FLiTo",
       "url": "https://huggingface.co/apple/FLiTo",
-      "velocity": 38.0
+      "velocity": 27.0
     },
     "huggingface:model:apple/FastFrames-L": {
       "first_seen": "2026-11-19T07:08:04.085253+00:00",
@@ -55834,17 +55946,17 @@
     },
     "huggingface:model:deepseek-ai/DeepSeek-V4.1-Flash-1214": {
       "first_seen": "2026-12-14T13:48:56.293744+00:00",
-      "last_seen": "2026-12-25T05:41:48.721298+00:00",
-      "peak_signal": 5032,
-      "prior_value": 4889,
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 5119,
+      "prior_value": 5032,
       "reported_at": "2026-12-15T19:23:07.347061+00:00",
       "signal_name": "likes",
-      "signal_value": 5032,
+      "signal_value": 5119,
       "source": "huggingface",
       "source_id": "model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "velocity": 143.0
+      "velocity": 87.0
     },
     "huggingface:model:distilbert/distilbert-base-uncased": {
       "first_seen": "2026-09-05T04:13:36.940109+00:00",
@@ -56434,6 +56546,20 @@
       "url": "https://huggingface.co/inclusionAI/Ling-3.2-air",
       "velocity": 40.0
     },
+    "huggingface:model:inclusionAI/Ling-3.3-flash": {
+      "first_seen": "2026-12-26T05:37:23.142921+00:00",
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 235,
+      "prior_value": 235,
+      "reported_at": null,
+      "signal_name": "likes",
+      "signal_value": 235,
+      "source": "huggingface",
+      "source_id": "model:inclusionAI/Ling-3.3-flash",
+      "title": "inclusionAI/Ling-3.3-flash",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "velocity": 235.0
+    },
     "huggingface:model:inclusionAI/LingSante-3.1-flash": {
       "first_seen": "2026-11-24T09:40:38.556608+00:00",
       "last_seen": "2026-11-26T07:59:54.815913+00:00",
@@ -56716,17 +56842,17 @@
     },
     "huggingface:model:meta-models/Muse-Glimmer-1.5-30B": {
       "first_seen": "2026-12-19T04:54:24.003271+00:00",
-      "last_seen": "2026-12-25T05:41:48.721298+00:00",
-      "peak_signal": 1826,
-      "prior_value": 1689,
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 1944,
+      "prior_value": 1826,
       "reported_at": "2026-12-20T04:43:22.060640+00:00",
       "signal_name": "likes",
-      "signal_value": 1826,
+      "signal_value": 1944,
       "source": "huggingface",
       "source_id": "model:meta-models/Muse-Glimmer-1.5-30B",
       "title": "meta-models/Muse-Glimmer-1.5-30B",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "velocity": 137.0
+      "velocity": 118.0
     },
     "huggingface:model:meta-models/Muse-Glimmer-1.5-30B-GGUF": {
       "first_seen": "2026-12-23T05:47:41.675462+00:00",
@@ -56912,31 +57038,31 @@
     },
     "huggingface:model:mistralai/NemoChonk-Flash-422B-A24B-Preview": {
       "first_seen": "2026-12-18T05:00:19.930684+00:00",
-      "last_seen": "2026-12-25T05:41:48.721298+00:00",
-      "peak_signal": 979,
-      "prior_value": 935,
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 990,
+      "prior_value": 979,
       "reported_at": "2026-12-19T04:54:24.003271+00:00",
       "signal_name": "likes",
-      "signal_value": 979,
+      "signal_value": 990,
       "source": "huggingface",
       "source_id": "model:mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
-      "velocity": 44.0
+      "velocity": 11.0
     },
     "huggingface:model:mistralai/NemoChonk-Nano-95B-A7B-Preview": {
       "first_seen": "2026-12-18T05:00:19.930684+00:00",
-      "last_seen": "2026-12-25T05:41:48.721298+00:00",
-      "peak_signal": 2710,
-      "prior_value": 2569,
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 2786,
+      "prior_value": 2710,
       "reported_at": "2026-12-18T05:00:19.930684+00:00",
       "signal_name": "likes",
-      "signal_value": 2710,
+      "signal_value": 2786,
       "source": "huggingface",
       "source_id": "model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "velocity": 141.0
+      "velocity": 76.0
     },
     "huggingface:model:mistralai/Shieldstral-1.0-3B": {
       "first_seen": "2026-08-07T03:11:38.914505+00:00",
@@ -57232,6 +57358,20 @@
       "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-3-Puzzle-75B-A9B-NVFP4",
       "velocity": 1.0
     },
+    "huggingface:model:nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF": {
+      "first_seen": "2026-12-26T05:37:23.142921+00:00",
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 331,
+      "prior_value": 331,
+      "reported_at": null,
+      "signal_name": "likes",
+      "signal_value": 331,
+      "source": "huggingface",
+      "source_id": "model:nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "title": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "velocity": 331.0
+    },
     "huggingface:model:nvidia/NVIDIA-NemotronLabs-VoiceChat-11B": {
       "first_seen": "2026-08-07T03:11:38.914505+00:00",
       "last_seen": "2026-08-13T02:36:08.576826+00:00",
@@ -57276,17 +57416,17 @@
     },
     "huggingface:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B": {
       "first_seen": "2026-12-21T05:14:18.551434+00:00",
-      "last_seen": "2026-12-25T05:41:48.721298+00:00",
-      "peak_signal": 1042,
-      "prior_value": 956,
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 1099,
+      "prior_value": 1042,
       "reported_at": "2026-12-22T06:30:42.816897+00:00",
       "signal_name": "likes",
-      "signal_value": 1042,
+      "signal_value": 1099,
       "source": "huggingface",
       "source_id": "model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "velocity": 86.0
+      "velocity": 57.0
     },
     "huggingface:model:nvidia/Nemotron-Labs-Image-30B-A3B": {
       "first_seen": "2026-11-26T07:59:54.815913+00:00",
@@ -58270,17 +58410,17 @@
     },
     "huggingface:model:tencent/Hy4.1-flash": {
       "first_seen": "2026-12-25T05:41:48.721298+00:00",
-      "last_seen": "2026-12-25T05:41:48.721298+00:00",
-      "peak_signal": 310,
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 362,
       "prior_value": 310,
       "reported_at": null,
       "signal_name": "likes",
-      "signal_value": 310,
+      "signal_value": 362,
       "source": "huggingface",
       "source_id": "model:tencent/Hy4.1-flash",
       "title": "tencent/Hy4.1-flash",
       "url": "https://huggingface.co/tencent/Hy4.1-flash",
-      "velocity": 310.0
+      "velocity": 52.0
     },
     "huggingface:model:tencent/Qwen3.8-27B-DSpine-b16": {
       "first_seen": "2026-11-12T06:58:19.999749+00:00",
@@ -58536,17 +58676,17 @@
     },
     "huggingface:model:unsloth/Muse-Glimmer-1.5-30B-GGUF": {
       "first_seen": "2026-12-20T04:43:22.060640+00:00",
-      "last_seen": "2026-12-25T05:41:48.721298+00:00",
-      "peak_signal": 923,
-      "prior_value": 847,
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 967,
+      "prior_value": 923,
       "reported_at": "2026-12-23T05:47:41.675462+00:00",
       "signal_name": "likes",
-      "signal_value": 923,
+      "signal_value": 967,
       "source": "huggingface",
       "source_id": "model:unsloth/Muse-Glimmer-1.5-30B-GGUF",
       "title": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
       "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
-      "velocity": 76.0
+      "velocity": 44.0
     },
     "huggingface:model:unsloth/Muse-Glimmer-30B-GGUF": {
       "first_seen": "2026-08-11T02:19:41.890036+00:00",
@@ -58634,17 +58774,17 @@
     },
     "huggingface:model:unsloth/Qwen4-35B-A3B-GGUF": {
       "first_seen": "2026-12-05T07:25:28.265693+00:00",
-      "last_seen": "2026-12-25T05:41:48.721298+00:00",
-      "peak_signal": 4785,
-      "prior_value": 4720,
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 4823,
+      "prior_value": 4785,
       "reported_at": "2026-12-05T07:25:28.265693+00:00",
       "signal_name": "likes",
-      "signal_value": 4785,
+      "signal_value": 4823,
       "source": "huggingface",
       "source_id": "model:unsloth/Qwen4-35B-A3B-GGUF",
       "title": "unsloth/Qwen4-35B-A3B-GGUF",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-      "velocity": 65.0
+      "velocity": 38.0
     },
     "huggingface:model:unsloth/embeddinggemma-2-GGUF": {
       "first_seen": "2026-10-08T05:50:04.133372+00:00",
@@ -58830,17 +58970,17 @@
     },
     "huggingface:model:zai-org/GLM-5.4": {
       "first_seen": "2026-12-24T05:50:52.593030+00:00",
-      "last_seen": "2026-12-25T05:41:48.721298+00:00",
-      "peak_signal": 802,
-      "prior_value": 639,
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 867,
+      "prior_value": 802,
       "reported_at": "2026-12-24T05:50:52.593030+00:00",
       "signal_name": "likes",
-      "signal_value": 802,
+      "signal_value": 867,
       "source": "huggingface",
       "source_id": "model:zai-org/GLM-5.4",
       "title": "zai-org/GLM-5.4",
       "url": "https://huggingface.co/zai-org/GLM-5.4",
-      "velocity": 163.0
+      "velocity": 65.0
     },
     "huggingface:paper:2504.15476": {
       "first_seen": "2026-09-04T04:18:04.014033+00:00",
@@ -87934,6 +88074,20 @@
       "url": "https://arxiv.org/abs/2612.31529",
       "velocity": 2.0
     },
+    "huggingface:paper:2612.31909": {
+      "first_seen": "2026-12-26T05:37:23.142921+00:00",
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 8,
+      "prior_value": 8,
+      "reported_at": null,
+      "signal_name": "upvotes",
+      "signal_value": 8,
+      "source": "huggingface",
+      "source_id": "paper:2612.31909",
+      "title": "BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation",
+      "url": "https://arxiv.org/abs/2612.31909",
+      "velocity": 8.0
+    },
     "huggingface:paper:2612.31967": {
       "first_seen": "2026-12-25T05:41:48.721298+00:00",
       "last_seen": "2026-12-25T05:41:48.721298+00:00",
@@ -88144,6 +88298,20 @@
       "url": "https://arxiv.org/abs/2612.34255",
       "velocity": 2.0
     },
+    "huggingface:paper:2612.34280": {
+      "first_seen": "2026-12-26T05:37:23.142921+00:00",
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 3,
+      "prior_value": 3,
+      "reported_at": null,
+      "signal_name": "upvotes",
+      "signal_value": 3,
+      "source": "huggingface",
+      "source_id": "paper:2612.34280",
+      "title": "Language Models as Observers of Their Own Bias",
+      "url": "https://arxiv.org/abs/2612.34280",
+      "velocity": 3.0
+    },
     "huggingface:paper:2612.34691": {
       "first_seen": "2026-12-24T05:50:52.593030+00:00",
       "last_seen": "2026-12-24T05:50:52.593030+00:00",
@@ -88185,6 +88353,20 @@
       "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
       "url": "https://arxiv.org/abs/2612.35112",
       "velocity": 23.0
+    },
+    "huggingface:paper:2612.35130": {
+      "first_seen": "2026-12-26T05:37:23.142921+00:00",
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 2,
+      "prior_value": 2,
+      "reported_at": null,
+      "signal_name": "upvotes",
+      "signal_value": 2,
+      "source": "huggingface",
+      "source_id": "paper:2612.35130",
+      "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
+      "url": "https://arxiv.org/abs/2612.35130",
+      "velocity": 2.0
     },
     "huggingface:paper:2612.35476": {
       "first_seen": "2026-12-23T05:47:41.675462+00:00",
@@ -88298,6 +88480,34 @@
       "url": "https://arxiv.org/abs/2612.36998",
       "velocity": 14.0
     },
+    "huggingface:paper:2612.37025": {
+      "first_seen": "2026-12-26T05:37:23.142921+00:00",
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 1,
+      "prior_value": 1,
+      "reported_at": null,
+      "signal_name": "upvotes",
+      "signal_value": 1,
+      "source": "huggingface",
+      "source_id": "paper:2612.37025",
+      "title": "R^2: Geometric Regressors Are Effective Point Cloud Registration Learners",
+      "url": "https://arxiv.org/abs/2612.37025",
+      "velocity": 1.0
+    },
+    "huggingface:paper:2612.37326": {
+      "first_seen": "2026-12-26T05:37:23.142921+00:00",
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 8,
+      "prior_value": 8,
+      "reported_at": null,
+      "signal_name": "upvotes",
+      "signal_value": 8,
+      "source": "huggingface",
+      "source_id": "paper:2612.37326",
+      "title": "SafeJev: Toward Scalable Monitoring through Question-Conditioned Activation Monitoring",
+      "url": "https://arxiv.org/abs/2612.37326",
+      "velocity": 8.0
+    },
     "huggingface:paper:2612.37438": {
       "first_seen": "2026-12-24T05:50:52.593030+00:00",
       "last_seen": "2026-12-24T05:50:52.593030+00:00",
@@ -88339,6 +88549,20 @@
       "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
       "url": "https://arxiv.org/abs/2612.37602",
       "velocity": 3.0
+    },
+    "huggingface:paper:2612.37946": {
+      "first_seen": "2026-12-26T05:37:23.142921+00:00",
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 6,
+      "prior_value": 6,
+      "reported_at": null,
+      "signal_name": "upvotes",
+      "signal_value": 6,
+      "source": "huggingface",
+      "source_id": "paper:2612.37946",
+      "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
+      "url": "https://arxiv.org/abs/2612.37946",
+      "velocity": 6.0
     },
     "huggingface:paper:2612.38306": {
       "first_seen": "2026-12-24T05:50:52.593030+00:00",
@@ -88423,6 +88647,20 @@
       "title": "CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging",
       "url": "https://arxiv.org/abs/2612.38977",
       "velocity": 3.0
+    },
+    "huggingface:paper:2612.39025": {
+      "first_seen": "2026-12-26T05:37:23.142921+00:00",
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 12,
+      "prior_value": 12,
+      "reported_at": null,
+      "signal_name": "upvotes",
+      "signal_value": 12,
+      "source": "huggingface",
+      "source_id": "paper:2612.39025",
+      "title": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
+      "url": "https://arxiv.org/abs/2612.39025",
+      "velocity": 12.0
     },
     "huggingface:paper:2612.39353": {
       "first_seen": "2026-12-25T05:41:48.721298+00:00",
@@ -88536,6 +88774,48 @@
       "url": "https://arxiv.org/abs/2612.40097",
       "velocity": 2.0
     },
+    "huggingface:paper:2612.40502": {
+      "first_seen": "2026-12-26T05:37:23.142921+00:00",
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 10,
+      "prior_value": 10,
+      "reported_at": null,
+      "signal_name": "upvotes",
+      "signal_value": 10,
+      "source": "huggingface",
+      "source_id": "paper:2612.40502",
+      "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+      "url": "https://arxiv.org/abs/2612.40502",
+      "velocity": 10.0
+    },
+    "huggingface:paper:2612.40532": {
+      "first_seen": "2026-12-26T05:37:23.142921+00:00",
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 3,
+      "prior_value": 3,
+      "reported_at": null,
+      "signal_name": "upvotes",
+      "signal_value": 3,
+      "source": "huggingface",
+      "source_id": "paper:2612.40532",
+      "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
+      "url": "https://arxiv.org/abs/2612.40532",
+      "velocity": 3.0
+    },
+    "huggingface:paper:2612.40954": {
+      "first_seen": "2026-12-26T05:37:23.142921+00:00",
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 3,
+      "prior_value": 3,
+      "reported_at": null,
+      "signal_name": "upvotes",
+      "signal_value": 3,
+      "source": "huggingface",
+      "source_id": "paper:2612.40954",
+      "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
+      "url": "https://arxiv.org/abs/2612.40954",
+      "velocity": 3.0
+    },
     "huggingface:paper:2612.40964": {
       "first_seen": "2026-12-25T05:41:48.721298+00:00",
       "last_seen": "2026-12-25T05:41:48.721298+00:00",
@@ -88549,6 +88829,20 @@
       "title": "MoRA-World: A World Robots Can Practice In",
       "url": "https://arxiv.org/abs/2612.40964",
       "velocity": 7.0
+    },
+    "huggingface:paper:2612.41052": {
+      "first_seen": "2026-12-26T05:37:23.142921+00:00",
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 0,
+      "prior_value": 0,
+      "reported_at": null,
+      "signal_name": "upvotes",
+      "signal_value": 0,
+      "source": "huggingface",
+      "source_id": "paper:2612.41052",
+      "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+      "url": "https://arxiv.org/abs/2612.41052",
+      "velocity": 0.0
     },
     "huggingface:paper:2612.41057": {
       "first_seen": "2026-12-25T05:41:48.721298+00:00",
@@ -88564,6 +88858,48 @@
       "url": "https://arxiv.org/abs/2612.41057",
       "velocity": 2.0
     },
+    "huggingface:paper:2612.41084": {
+      "first_seen": "2026-12-26T05:37:23.142921+00:00",
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 2,
+      "prior_value": 2,
+      "reported_at": null,
+      "signal_name": "upvotes",
+      "signal_value": 2,
+      "source": "huggingface",
+      "source_id": "paper:2612.41084",
+      "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+      "url": "https://arxiv.org/abs/2612.41084",
+      "velocity": 2.0
+    },
+    "huggingface:paper:2612.41229": {
+      "first_seen": "2026-12-26T05:37:23.142921+00:00",
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 3,
+      "prior_value": 3,
+      "reported_at": null,
+      "signal_name": "upvotes",
+      "signal_value": 3,
+      "source": "huggingface",
+      "source_id": "paper:2612.41229",
+      "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+      "url": "https://arxiv.org/abs/2612.41229",
+      "velocity": 3.0
+    },
+    "huggingface:paper:2612.41291": {
+      "first_seen": "2026-12-26T05:37:23.142921+00:00",
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 132,
+      "prior_value": 132,
+      "reported_at": null,
+      "signal_name": "upvotes",
+      "signal_value": 132,
+      "source": "huggingface",
+      "source_id": "paper:2612.41291",
+      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "url": "https://arxiv.org/abs/2612.41291",
+      "velocity": 132.0
+    },
     "huggingface:paper:2612.41332": {
       "first_seen": "2026-12-25T05:41:48.721298+00:00",
       "last_seen": "2026-12-25T05:41:48.721298+00:00",
@@ -88578,6 +88914,20 @@
       "url": "https://arxiv.org/abs/2612.41332",
       "velocity": 0.0
     },
+    "huggingface:paper:2612.41432": {
+      "first_seen": "2026-12-26T05:37:23.142921+00:00",
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 8,
+      "prior_value": 8,
+      "reported_at": null,
+      "signal_name": "upvotes",
+      "signal_value": 8,
+      "source": "huggingface",
+      "source_id": "paper:2612.41432",
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "url": "https://arxiv.org/abs/2612.41432",
+      "velocity": 8.0
+    },
     "huggingface:paper:2612.41443": {
       "first_seen": "2026-12-25T05:41:48.721298+00:00",
       "last_seen": "2026-12-25T05:41:48.721298+00:00",
@@ -88591,6 +88941,20 @@
       "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
       "url": "https://arxiv.org/abs/2612.41443",
       "velocity": 18.0
+    },
+    "huggingface:paper:2612.41450": {
+      "first_seen": "2026-12-26T05:37:23.142921+00:00",
+      "last_seen": "2026-12-26T05:37:23.142921+00:00",
+      "peak_signal": 103,
+      "prior_value": 103,
+      "reported_at": null,
+      "signal_name": "upvotes",
+      "signal_value": 103,
+      "source": "huggingface",
+      "source_id": "paper:2612.41450",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "url": "https://arxiv.org/abs/2612.41450",
+      "velocity": 103.0
     },
     "huggingface:paper:2612.41454": {
       "first_seen": "2026-12-25T05:41:48.721298+00:00",
